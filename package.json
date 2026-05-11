@@ -1,0 +1,39 @@
+{
+  "name": "chronos-protocol",
+  "version": "1.0.0",
+  "description": "High-performance distributed event bus challenge",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run start:engine\" \"npm run start:api\" \"npm run start:dashboard\"",
+    "start:engine": "ts-node core/Engine.ts",
+    "start:api": "ts-node api/Server.ts",
+    "start:dashboard": "vite",
+    "test:stress": "jest tests/stress.test.ts",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "concurrently": "^8.2.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.284.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^1.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.9",
+    "@types/react": "^18.2.21",
+    "@types/react-dom": "^18.2.7",
+    "@types/express": "^4.17.17",
+    "@vitejs/plugin-react": "^4.0.4",
+    "typescript": "^5.2.2",
+    "ts-node": "^10.9.1",
+    "vite": "^4.4.9",
+    "tailwindcss": "^3.3.3",
+    "autoprefixer": "^10.4.15",
+    "postcss": "^8.4.29",
+    "jest": "^29.6.4",
+    "ts-jest": "^29.1.1"
+  }
+}
